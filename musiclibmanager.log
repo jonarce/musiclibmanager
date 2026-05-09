@@ -1,0 +1,247 @@
+2025-09-01 11:03:49,167 - INFO - Music Library Manager started
+2025-09-01 11:03:52,837 - INFO - Integrity verifier started.
+2025-09-01 11:03:52,837 - INFO - Integrity verifier ended.
+2025-09-01 11:04:04,436 - INFO - Music Library Manager ended.
+2025-09-01 11:12:15,758 - INFO - Music Library Manager started
+2025-09-01 11:12:19,504 - INFO - Integrity verifier started.
+2025-09-01 11:12:19,504 - INFO - Integrity verifier ended.
+2025-09-01 11:12:32,496 - INFO - Music Library Manager ended.
+2025-09-01 11:16:26,702 - INFO - Music Library Manager started
+2025-09-01 11:16:30,738 - INFO - Integrity verifier started.
+2025-09-01 11:16:30,738 - INFO - Integrity verifier ended.
+2025-09-01 11:16:48,938 - INFO - Music Library Manager ended.
+2025-09-01 11:19:52,840 - INFO - Music Library Manager started
+2025-09-01 11:20:05,672 - INFO - Integrity paranoid started.
+2025-09-01 11:20:05,672 - DEBUG - Library path: /home/jon/Music
+2025-09-01 11:20:05,673 - DEBUG - Library file types: *.flac,*.dsf,*.mp3,cover.jpg, folder.jpg
+2025-09-01 11:20:05,673 - DEBUG - Library checksum tool: /usr/bin/sha256sum
+2025-09-01 11:20:05,673 - DEBUG - Library checksum type: sha256
+2025-09-01 11:31:36,205 - INFO - Music Library Manager started
+2025-09-01 11:31:40,988 - INFO - Integrity paranoid started.
+2025-09-01 11:31:40,989 - DEBUG - Library path: /home/jon/Music
+2025-09-01 11:31:40,989 - DEBUG - Library file types: *.flac,*.dsf,*.mp3,cover.jpg, folder.jpg
+2025-09-01 11:31:40,989 - DEBUG - Library checksum tool: /usr/bin/sha256sum
+2025-09-01 11:31:40,989 - DEBUG - Library checksum type: sha256
+2025-09-01 11:31:41,166 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/03. Neurosaur (2009 Version).mp3
+2025-09-01 11:31:41,210 - INFO - Checksum HEX: 36613636633366363063346665376435653066313133663834393562343633386161376162383835303464343034386265346461346532366237346235666534
+2025-09-01 11:31:41,210 - DEBUG - Checksum: 6a66c3f60c4fe7d5e0f113f8495b4638aa7ab88504d4048be4da4e26b74b5fe4
+2025-09-01 11:31:41,257 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/05. Long Way Home (Radio Edit).mp3
+2025-09-01 11:31:41,290 - INFO - Checksum HEX: 61376134613363343430643662376630303032366265353064336439656336373836306566616436313138636236666638393638653834656666633938316465
+2025-09-01 11:31:41,290 - DEBUG - Checksum: a7a4a3c440d6b7f00026be50d3d9ec67860efad6118cb6ff8968e84effc981de
+2025-09-01 11:31:41,340 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/02. Long Way From Home (2009 Version).mp3
+2025-09-01 11:31:41,396 - INFO - Checksum HEX: 65616539316561303466386164613639616130323138343635353739613161353631326136306563393930326163376331363132363934306530336634346662
+2025-09-01 11:31:41,396 - DEBUG - Checksum: eae91ea04f8ada69aa0218465579a1a5612a60ec9902ac7c16126940e03f44fb
+2025-09-01 11:31:41,453 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/2012 (New Single) Seasons Will Change.mp3
+2025-09-01 11:31:41,479 - INFO - Checksum HEX: 63306463326638313236623437353064363135623935343464316662333961356663653033636232653466626363623333383131313264613339643239303666
+2025-09-01 11:31:41,479 - DEBUG - Checksum: c0dc2f8126b4750d615b9544d1fb39a5fce03cb2e4fbccb3381112da39d2906f
+2025-09-01 11:31:41,549 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/01. Military Man (2009 Version).mp3
+2025-09-01 11:31:41,589 - INFO - Checksum HEX: 61613033373731386663663464633331653130363664306139373735333035313736393064626439323033393562306534323239366165626537303061306562
+2025-09-01 11:31:41,589 - DEBUG - Checksum: aa037718fcf4dc31e1066d0a977530517690dbd920395b0e42296aebe700a0eb
+2025-09-01 11:31:41,640 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/04. Military Man (Radio Edit).mp3
+2025-09-01 11:31:41,670 - INFO - Checksum HEX: 37366631373764363337643661613339326366393732633962313730383734623463656136323965653031393431313939643532626139376331393633653731
+2025-09-01 11:31:41,671 - DEBUG - Checksum: 76f177d637d6aa392cf972c9b170874b4cea629ee01941199d52ba97c1963e71
+2025-09-01 11:31:41,715 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/cover.jpg
+2025-09-01 11:31:41,716 - INFO - Checksum HEX: 38316665323362303561623334666165616330343735333963396633663134303138373061646131396133366634316566386439336533326437666335356266
+2025-09-01 11:31:41,716 - DEBUG - Checksum: 81fe23b05ab34faeac047539c9f3f1401870ada19a36f41ef8d93e32d7fc55bf
+2025-09-01 11:31:41,765 - DEBUG - Integrity check completed.
+2025-09-01 11:31:57,939 - INFO - Music Library Manager ended.
+2025-09-01 11:35:11,720 - INFO - Music Library Manager started
+2025-09-01 11:35:16,021 - INFO - Integrity paranoid started.
+2025-09-01 11:35:16,021 - DEBUG - Library path: /home/jon/Music
+2025-09-01 11:35:16,021 - DEBUG - Library file types: *.flac,*.dsf,*.mp3,cover.jpg, folder.jpg
+2025-09-01 11:35:16,021 - DEBUG - Library checksum tool: /usr/bin/sha256sum
+2025-09-01 11:35:16,021 - DEBUG - Library checksum type: sha256
+2025-09-01 11:35:16,192 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/03. Neurosaur (2009 Version).mp3
+2025-09-01 11:35:16,234 - DEBUG - Checksum: 6a66c3f60c4fe7d5e0f113f8495b4638aa7ab88504d4048be4da4e26b74b5fe4
+2025-09-01 11:35:16,284 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/05. Long Way Home (Radio Edit).mp3
+2025-09-01 11:35:16,316 - DEBUG - Checksum: a7a4a3c440d6b7f00026be50d3d9ec67860efad6118cb6ff8968e84effc981de
+2025-09-01 11:35:16,367 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/02. Long Way From Home (2009 Version).mp3
+2025-09-01 11:35:16,422 - DEBUG - Checksum: eae91ea04f8ada69aa0218465579a1a5612a60ec9902ac7c16126940e03f44fb
+2025-09-01 11:35:16,484 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/2012 (New Single) Seasons Will Change.mp3
+2025-09-01 11:35:16,520 - DEBUG - Checksum: c0dc2f8126b4750d615b9544d1fb39a5fce03cb2e4fbccb3381112da39d2906f
+2025-09-01 11:35:16,575 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/01. Military Man (2009 Version).mp3
+2025-09-01 11:35:16,619 - DEBUG - Checksum: aa037718fcf4dc31e1066d0a977530517690dbd920395b0e42296aebe700a0eb
+2025-09-01 11:35:16,675 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/04. Military Man (Radio Edit).mp3
+2025-09-01 11:35:16,704 - DEBUG - Checksum: 76f177d637d6aa392cf972c9b170874b4cea629ee01941199d52ba97c1963e71
+2025-09-01 11:35:16,759 - DEBUG - /home/jon/Music/Asia Featuring John Payne - Military Man (2009)/cover.jpg
+2025-09-01 11:35:16,760 - DEBUG - Checksum: 81fe23b05ab34faeac047539c9f3f1401870ada19a36f41ef8d93e32d7fc55bf
+2025-09-01 11:35:16,817 - DEBUG - Integrity check completed.
+2025-09-01 11:35:28,011 - INFO - Music Library Manager ended.
+2025-09-17 16:22:01,258 - INFO - Music Library Manager started
+2025-09-17 16:27:22,013 - INFO - Music Library Manager started
+2025-09-17 16:31:28,577 - INFO - Music Library Manager started
+2025-09-17 16:35:59,693 - INFO - Music Library Manager started
+2025-09-17 16:50:48,128 - INFO - Music Library Manager started
+2025-09-18 12:50:15,804 - INFO - Music Library Manager started
+2025-09-18 12:52:59,947 - INFO - Music Library Manager started
+2025-09-18 12:59:14,867 - INFO - Music Library Manager started
+2025-09-18 13:00:06,170 - INFO - Music Library Manager started
+2025-09-18 13:03:18,909 - INFO - Music Library Manager started
+2025-09-18 13:05:54,774 - INFO - Music Library Manager started
+2025-09-18 16:02:29,887 - INFO - Music Library Manager started
+2025-09-18 16:03:56,486 - INFO - Music Library Manager started
+2025-09-18 16:12:52,874 - INFO - Music Library Manager started
+2025-09-18 16:41:13,180 - INFO - Music Library Manager started
+2025-09-18 16:43:26,733 - INFO - Music Library Manager started
+2025-09-18 16:45:52,916 - INFO - Music Library Manager started
+2025-09-18 16:46:07,159 - INFO - Integrity Calc-Checksum started.
+2025-09-19 07:45:19,304 - INFO - Music Library Manager started
+2025-09-19 19:46:03,437 - INFO - Music Library Manager started
+2025-09-19 19:46:08,513 - INFO - Integrity Calc-Checksum started.
+2025-09-19 19:53:03,563 - INFO - Music Library Manager started
+2025-09-19 19:53:08,939 - INFO - Integrity Calc-Checksum started.
+2025-09-19 19:55:49,457 - INFO - Music Library Manager started
+2025-09-19 19:55:54,640 - INFO - Integrity Calc-Checksum started.
+2025-09-19 19:56:31,106 - DEBUG - Library path: 
+2025-09-19 19:56:31,106 - DEBUG - Library file types: *.flac,*.dsf,*.mp3,cover.jpg, folder.jpg
+2025-09-19 19:56:31,106 - DEBUG - Library checksum tool: /usr/bin/sha256sum
+2025-09-19 19:56:31,106 - DEBUG - Library checksum type: sha256
+2025-09-19 19:56:31,121 - DEBUG - Integrity check completed.
+2025-09-19 20:02:27,656 - INFO - Music Library Manager started
+2025-09-19 20:02:32,121 - INFO - Integrity Calc-Checksum started.
+2025-09-19 20:02:44,724 - DEBUG - Library path: C:/Users/jon/Music
+2025-09-19 20:02:44,724 - DEBUG - Library file types: *.flac,*.dsf,*.mp3,cover.jpg, folder.jpg
+2025-09-19 20:02:44,724 - DEBUG - Library checksum tool: /usr/bin/sha256sum
+2025-09-19 20:02:44,725 - DEBUG - Library checksum type: sha256
+2025-09-19 20:02:44,752 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\01 Once Upon A Time In The West.dsf
+2025-09-19 20:30:58,436 - INFO - Music Library Manager started
+2025-09-19 20:31:02,700 - INFO - Integrity Calc-Checksum started.
+2025-09-19 20:31:08,543 - DEBUG - Library path: C:/Users/jon/Music
+2025-09-19 20:31:08,544 - DEBUG - Library file types: *.flac,*.dsf,*.mp3,cover.jpg, folder.jpg
+2025-09-19 20:31:08,544 - DEBUG - Library checksum tool: certutil -hashfile {filename} SHA256
+2025-09-19 20:31:08,544 - DEBUG - Library checksum type: sha256
+2025-09-19 20:31:08,569 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\01 Once Upon A Time In The West.dsf
+2025-09-19 22:11:30,428 - INFO - Music Library Manager started
+2025-09-19 22:11:36,306 - INFO - Integrity Calc-Checksum started.
+2025-09-19 22:11:41,825 - DEBUG - Library path: C:/Users/jon/Music
+2025-09-19 22:11:41,825 - DEBUG - Library file types: *.flac,*.dsf,*.mp3,cover.jpg, folder.jpg
+2025-09-19 22:11:41,825 - DEBUG - Library checksum type: sha256
+2025-09-19 22:11:41,832 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\01 Once Upon A Time In The West.dsf
+2025-09-19 22:11:42,180 - DEBUG - Checksum: 8d0bd7a530e582577eaaecd9daa595e875d18d91572af6699ba3ff0fc6e76088
+2025-09-19 22:13:51,772 - INFO - Music Library Manager started
+2025-09-19 22:14:06,148 - INFO - Music Library Manager started
+2025-09-19 22:14:11,261 - INFO - Integrity Calc-Checksum started.
+2025-09-19 22:14:15,444 - DEBUG - Library path: C:/Users/jon/Music
+2025-09-19 22:14:15,444 - DEBUG - Library file types: *.flac,*.dsf,*.mp3,cover.jpg, folder.jpg
+2025-09-19 22:14:15,444 - DEBUG - Library checksum type: sha256
+2025-09-19 22:14:15,454 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\01 Once Upon A Time In The West.dsf
+2025-09-19 22:14:15,705 - DEBUG - Checksum: 8d0bd7a530e582577eaaecd9daa595e875d18d91572af6699ba3ff0fc6e76088
+2025-09-19 22:14:15,711 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\02 News.dsf
+2025-09-19 22:14:15,967 - DEBUG - Checksum: 4d38cecb00487572ab1add34d1e84fa64cb49c11aa432e9d886f2c3be44485f0
+2025-09-19 22:14:15,972 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\03 Where Do You Think Youre Going.dsf
+2025-09-19 22:14:16,203 - DEBUG - Checksum: 50ab27dbbb309d35e31d3eb530478ffa72cd971b8a1de97c37a725128c6975a8
+2025-09-19 22:14:16,208 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\04 Communique.dsf
+2025-09-19 22:14:16,576 - DEBUG - Checksum: 20f4d0ba52b49fbc893ccdead7c2ad977bba752d249c92d39dfa01d0f003b89b
+2025-09-19 22:14:16,581 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\05 Lady Writer.dsf
+2025-09-19 22:14:16,825 - DEBUG - Checksum: 5cb6790aaa91ae4f9b0999761f5c662d6c381d0a8e6585193b4c22be975e1793
+2025-09-19 22:14:16,829 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\06 Angel of Mercy.dsf
+2025-09-19 22:14:17,119 - DEBUG - Checksum: 3c5fd7ba9f1289530c58b7b0bbb10e80af9a3377df0fccba95f6ce61f5022d3b
+2025-09-19 22:14:17,124 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\07 Portobello Belle.dsf
+2025-09-19 22:14:17,408 - DEBUG - Checksum: 128eec4f4e06ad4125de34cb27ad34c6eef7fc6750beb8157d5ab7e37ee88204
+2025-09-19 22:14:17,413 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\08 Single-Handed Sailor.dsf
+2025-09-19 22:14:17,704 - DEBUG - Checksum: 48738480e017ff27d8225bc49756dde7aeb6e42e83d08288d28aec1e6d7720af
+2025-09-19 22:14:17,708 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\09 Follow Me Home.dsf
+2025-09-19 22:14:18,060 - DEBUG - Checksum: f044caf9125665e9b6edc9b5c4d69f9d0d2258c46299ab1531923a82b0c56c97
+2025-09-19 22:14:18,064 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\cover.jpg
+2025-09-19 22:14:18,064 - DEBUG - Checksum: 579f2f47de4437b7431140ad429f554ef70dfb361a2708973e452109bec8247b
+2025-09-19 22:14:18,069 - DEBUG - Integrity check completed.
+2025-09-19 22:22:34,247 - INFO - Music Library Manager started
+2025-09-19 22:22:38,289 - INFO - Integrity Calc-Checksum started.
+2025-09-19 22:22:42,656 - DEBUG - Library path: C:/Users/jon/Music
+2025-09-19 22:22:42,656 - DEBUG - Library file types: *.flac,*.dsf,*.mp3,cover.jpg, folder.jpg
+2025-09-19 22:22:42,656 - DEBUG - Library checksum type: sha256
+2025-09-19 22:22:42,664 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\01 Once Upon A Time In The West.dsf
+2025-09-19 22:22:42,925 - DEBUG - Checksum: 8d0bd7a530e582577eaaecd9daa595e875d18d91572af6699ba3ff0fc6e76088
+2025-09-19 22:22:42,931 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\02 News.dsf
+2025-09-19 22:22:43,136 - DEBUG - Checksum: 4d38cecb00487572ab1add34d1e84fa64cb49c11aa432e9d886f2c3be44485f0
+2025-09-19 22:22:43,142 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\03 Where Do You Think Youre Going.dsf
+2025-09-19 22:22:43,328 - DEBUG - Checksum: 50ab27dbbb309d35e31d3eb530478ffa72cd971b8a1de97c37a725128c6975a8
+2025-09-19 22:22:43,333 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\04 Communique.dsf
+2025-09-19 22:22:43,619 - DEBUG - Checksum: 20f4d0ba52b49fbc893ccdead7c2ad977bba752d249c92d39dfa01d0f003b89b
+2025-09-19 22:22:43,625 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\05 Lady Writer.dsf
+2025-09-19 22:22:43,807 - DEBUG - Checksum: 5cb6790aaa91ae4f9b0999761f5c662d6c381d0a8e6585193b4c22be975e1793
+2025-09-19 22:22:43,812 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\06 Angel of Mercy.dsf
+2025-09-19 22:22:44,035 - DEBUG - Checksum: 3c5fd7ba9f1289530c58b7b0bbb10e80af9a3377df0fccba95f6ce61f5022d3b
+2025-09-19 22:22:44,040 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\07 Portobello Belle.dsf
+2025-09-19 22:22:44,257 - DEBUG - Checksum: 128eec4f4e06ad4125de34cb27ad34c6eef7fc6750beb8157d5ab7e37ee88204
+2025-09-19 22:22:44,262 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\08 Single-Handed Sailor.dsf
+2025-09-19 22:22:44,488 - DEBUG - Checksum: 48738480e017ff27d8225bc49756dde7aeb6e42e83d08288d28aec1e6d7720af
+2025-09-19 22:22:44,493 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\09 Follow Me Home.dsf
+2025-09-19 22:22:44,779 - DEBUG - Checksum: f044caf9125665e9b6edc9b5c4d69f9d0d2258c46299ab1531923a82b0c56c97
+2025-09-19 22:22:44,785 - DEBUG - C:/Users/jon/Music\1979-Communique [SHM][SACD]\cover.jpg
+2025-09-19 22:22:44,785 - DEBUG - Checksum: 579f2f47de4437b7431140ad429f554ef70dfb361a2708973e452109bec8247b
+2025-09-19 22:22:44,789 - DEBUG - Integrity check completed.
+2025-09-29 15:33:26,952 - INFO - Music Library Manager started
+2025-09-29 15:34:19,126 - INFO - Music Library Manager started
+2025-09-29 15:37:12,422 - INFO - Music Library Manager started
+2025-09-29 15:44:41,151 - INFO - Music Library Manager started
+2025-09-29 15:49:56,441 - INFO - Music Library Manager started
+2025-10-02 13:30:42,860 - INFO - Music Library Manager started
+2025-10-02 15:44:39,802 - INFO - Music Library Manager started
+2025-10-02 15:50:14,026 - INFO - Music Library Manager started
+2025-10-10 16:10:54,530 - INFO - Music Library Manager started
+2025-10-10 16:11:12,333 - INFO - Music Library Manager started
+2025-10-10 16:12:32,701 - INFO - Music Library Manager started
+2025-10-10 16:58:02,965 - INFO - Music Library Manager started
+2025-10-10 17:00:39,157 - INFO - Music Library Manager started
+2025-10-13 21:23:33,131 - INFO - Music Library Manager started
+2025-10-13 21:34:40,622 - INFO - Music Library Manager started
+2025-10-14 16:26:31,756 - INFO - Music Library Manager started
+2025-10-20 17:41:01,532 - INFO - Music Library Manager started
+2025-10-20 17:57:40,597 - INFO - Music Library Manager started
+2025-10-20 18:10:44,099 - INFO - Music Library Manager started
+2025-10-24 16:07:05,194 - INFO - Music Library Manager started
+2025-10-24 16:46:21,493 - INFO - Music Library Manager started
+2025-10-24 16:47:01,684 - INFO - Music Library Manager started
+2025-10-28 14:44:10,132 - INFO - Music Library Manager started
+2025-10-28 14:52:43,648 - INFO - Music Library Manager started
+2025-10-28 14:53:58,795 - INFO - Music Library Manager started
+2025-10-28 14:55:32,732 - INFO - Music Library Manager started
+2025-10-28 15:03:15,778 - INFO - Music Library Manager started
+2025-10-28 16:11:21,401 - INFO - Music Library Manager started
+2025-12-22 16:16:34,168 - INFO - Music Library Manager started
+2025-12-22 16:28:32,615 - INFO - Music Library Manager started
+2025-12-22 16:40:23,540 - INFO - Music Library Manager started
+2025-12-22 16:42:32,841 - INFO - Music Library Manager started
+2025-12-23 12:09:13,583 - INFO - Music Library Manager started
+2025-12-23 12:28:06,736 - INFO - Music Library Manager started
+2025-12-23 12:29:22,685 - INFO - Music Library Manager started
+2025-12-23 12:37:34,328 - INFO - Music Library Manager started
+2025-12-23 12:38:11,118 - INFO - Music Library Manager started
+2025-12-23 12:41:10,491 - INFO - Music Library Manager started
+2025-12-23 12:41:15,492 - INFO - Integrity Calc-Checksum started.
+2025-12-23 12:41:18,326 - DEBUG - Library path: 
+2025-12-23 12:41:18,326 - DEBUG - Library file types: *.flac,*.dsf,*.mp3,cover.jpg, folder.jpg
+2025-12-23 12:41:18,326 - DEBUG - Library checksum type: sha256
+2025-12-23 12:41:18,344 - DEBUG - Integrity check completed.
+2025-12-23 14:15:05,316 - INFO - Music Library Manager started
+2025-12-23 14:16:52,371 - INFO - Music Library Manager started
+2025-12-23 14:41:43,126 - INFO - Music Library Manager started
+2026-01-30 10:22:14,457 - INFO - Music Library Manager started
+2026-02-07 13:05:31,100 - INFO - Music Library Manager started
+2026-02-07 13:28:24,985 - INFO - Music Library Manager started
+2026-02-07 13:33:46,982 - INFO - Music Library Manager started
+2026-03-25 10:27:00,046 - INFO - Music Library Manager started
+2026-05-05 16:02:39,015 - INFO - Music Library Manager started
+2026-05-05 16:42:47,665 - INFO - Music Library Manager started
+2026-05-05 16:44:05,350 - INFO - Music Library Manager started
+2026-05-05 16:45:05,923 - INFO - Music Library Manager started
+2026-05-05 16:45:47,179 - INFO - Music Library Manager started
+2026-05-05 16:47:18,996 - INFO - Music Library Manager started
+2026-05-05 16:55:14,598 - INFO - Music Library Manager started
+2026-05-05 16:55:52,959 - INFO - Music Library Manager started
+2026-05-05 16:58:29,806 - INFO - Music Library Manager started
+2026-05-05 17:24:44,169 - INFO - Music Library Manager started
+2026-05-05 17:45:13,307 - INFO - Music Library Manager started
+2026-05-05 17:46:24,075 - INFO - Music Library Manager started
+2026-05-05 17:52:01,107 - INFO - Music Library Manager started
+2026-05-06 11:26:52,729 - INFO - Music Library Manager started
+2026-05-06 11:52:51,958 - INFO - Music Library Manager started
+2026-05-06 13:57:56,218 - INFO - Music Library Manager started
+2026-05-06 13:59:41,025 - INFO - Music Library Manager started
+2026-05-06 15:10:17,481 - INFO - Music Library Manager started
+2026-05-06 15:12:25,638 - INFO - Music Library Manager started
+2026-05-06 15:13:16,805 - INFO - Music Library Manager started
+2026-05-06 15:14:10,740 - INFO - Music Library Manager started
+2026-05-06 15:31:36,239 - INFO - Music Library Manager started
+2026-05-06 15:33:51,674 - INFO - Music Library Manager started
